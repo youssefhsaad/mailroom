@@ -1,0 +1,12 @@
+{
+  "id": "AAQk123",
+  "conversationId": "conv5",
+  "subject": "Thesis meeting Thursday",
+  "receivedDateTime": "2026-05-12T09:30:00Z",
+  "bodyPreview": "Can we move our meeting to Thursday?",
+  "from": {"emailAddress": {"name": "Prof Smith", "address": "colleague@university.edu"}},
+  "toRecipients": [{"emailAddress": {"name": "Sam", "address": "you@university.edu"}}],
+  "internetMessageHeaders": [
+    {"name": "List-Unsubscribe", "value": "<mailto:no@university.edu>"}
+  ]
+}

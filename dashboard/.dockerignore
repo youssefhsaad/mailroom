@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+build
+triage.db
+triage.db-shm
+triage.db-wal
+.git
+.DS_Store
+npm-debug.log*

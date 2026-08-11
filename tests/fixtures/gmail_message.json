@@ -1,0 +1,15 @@
+{
+  "id": "18ab2",
+  "threadId": "thr9",
+  "snippet": "Quick question about the invoice",
+  "labelIds": ["INBOX", "IMPORTANT"],
+  "payload": {
+    "headers": [
+      {"name": "From", "value": "Acme Billing <billing@acme.com>"},
+      {"name": "To", "value": "personal@example.com"},
+      {"name": "Subject", "value": "Invoice #443"},
+      {"name": "Date", "value": "Tue, 06 May 2026 14:03:00 +0000"},
+      {"name": "List-Unsubscribe", "value": "<mailto:unsub@acme.com>"}
+    ]
+  }
+}

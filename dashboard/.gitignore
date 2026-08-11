@@ -1,0 +1,15 @@
+/node_modules
+/.next
+/.next.*
+/out
+/build
+next-env.d.ts
+*.tsbuildinfo
+
+# local SQLite state (user-owned)
+triage.db
+triage.db-shm
+triage.db-wal
+
+.DS_Store
+.env*.local
